@@ -9,6 +9,8 @@ The portfolio includes sections such as Home, About Me, Projects, Skills, and Co
 
 - HTML
 - CSS
+- Javascript
+  
 
 
 👨‍🏫 Acknowledgement
